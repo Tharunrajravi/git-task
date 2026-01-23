@@ -1,0 +1,4 @@
+#!/bin/bash
+# Script to print current date and time
+
+date
