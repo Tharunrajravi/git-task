@@ -2,3 +2,4 @@
 # Script to print current date and time
 
 date
+uptime
