@@ -3,3 +3,4 @@
 
 date
 uptime
+uname -a
